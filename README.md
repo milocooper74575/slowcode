@@ -6,7 +6,7 @@ Rust 写的认知协作式 coding agent。
 
 slowcode 相信慢就是快，在关键节点停下来，把创造空间留给工程师：先拆认知任务，再区分已知域、半已知域与未知域。slowcode 跳过需要人判断的部分，只实现已经讲清楚的任务。
 
-slowcode 以预编译二进制分发，源码不公开。安装脚本与发布包见下方。
+slowcode 以预编译二进制分发，公开仓库不包含源码。安装脚本与发布包见下方。
 
 ![status](https://img.shields.io/badge/status-early%20preview-orange)
 
