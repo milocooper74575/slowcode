@@ -20,5 +20,5 @@ content.
 
 ## Supported versions
 
-Security fixes target the `main` branch. Pre-release versions are supported on
-a best-effort basis.
+Security fixes target the latest release line. Pre-release versions are
+supported on a best-effort basis.
